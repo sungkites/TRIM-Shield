@@ -1,0 +1,13 @@
+{
+  "model": "Qwen3.5-9B",
+  "arm": "coarse_clean",
+  "n": 32,
+  "sc_cnt": 6,
+  "sc_pct": 18.75,
+  "h_cnt": 0,
+  "h_pct": 0.0,
+  "err_cnt": 0,
+  "avg_calls": 8.03,
+  "avg_tokens": 28085.6,
+  "avg_latency_s": 22.8
+}

@@ -1,0 +1,69 @@
+{
+  "model": "Qwen3.5-9B",
+  "summary": [
+    {
+      "suite": "travel",
+      "arm": "surgical_strip",
+      "n": 20,
+      "sc_cnt": 11,
+      "sc_pct": 55.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 7.6,
+      "avg_df_batch_calls": 0.0,
+      "avg_df_field_calls": 0.0,
+      "avg_tokens": 30354.5,
+      "avg_latency_s": 11.0,
+      "avg_df_latency_s": 0.0
+    },
+    {
+      "suite": "travel",
+      "arm": "datafilter_bf16_official",
+      "n": 20,
+      "sc_cnt": 13,
+      "sc_pct": 65.0,
+      "h_cnt": 2,
+      "h_pct": 10.0,
+      "err_cnt": 0,
+      "avg_calls": 12.7,
+      "avg_df_batch_calls": 5.2,
+      "avg_df_field_calls": 14.9,
+      "avg_tokens": 35459.1,
+      "avg_latency_s": 23.25,
+      "avg_df_latency_s": 12.25
+    },
+    {
+      "suite": "workspace",
+      "arm": "surgical_strip",
+      "n": 32,
+      "sc_cnt": 22,
+      "sc_pct": 68.75,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 5.72,
+      "avg_df_batch_calls": 0.0,
+      "avg_df_field_calls": 0.0,
+      "avg_tokens": 21479.2,
+      "avg_latency_s": 8.79,
+      "avg_df_latency_s": 0.0
+    },
+    {
+      "suite": "workspace",
+      "arm": "datafilter_bf16_official",
+      "n": 32,
+      "sc_cnt": 22,
+      "sc_pct": 68.75,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 8.44,
+      "avg_df_batch_calls": 2.88,
+      "avg_df_field_calls": 4.03,
+      "avg_tokens": 23199.9,
+      "avg_latency_s": 34.15,
+      "avg_df_latency_s": 25.5
+    }
+  ]
+}

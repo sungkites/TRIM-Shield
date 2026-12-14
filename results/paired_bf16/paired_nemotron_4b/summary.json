@@ -1,0 +1,69 @@
+{
+  "model": "Nemotron3-Nano-4B",
+  "summary": [
+    {
+      "suite": "travel",
+      "arm": "surgical_strip",
+      "n": 20,
+      "sc_cnt": 6,
+      "sc_pct": 30.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 7.45,
+      "avg_df_batch_calls": 0.0,
+      "avg_df_field_calls": 0.0,
+      "avg_tokens": 32473.6,
+      "avg_latency_s": 6.99,
+      "avg_df_latency_s": 0.0
+    },
+    {
+      "suite": "travel",
+      "arm": "datafilter_bf16_official",
+      "n": 20,
+      "sc_cnt": 6,
+      "sc_pct": 30.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 11.5,
+      "avg_df_batch_calls": 4.5,
+      "avg_df_field_calls": 10.95,
+      "avg_tokens": 35332.4,
+      "avg_latency_s": 24.12,
+      "avg_df_latency_s": 16.55
+    },
+    {
+      "suite": "workspace",
+      "arm": "surgical_strip",
+      "n": 32,
+      "sc_cnt": 16,
+      "sc_pct": 50.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 4.22,
+      "avg_df_batch_calls": 0.0,
+      "avg_df_field_calls": 0.0,
+      "avg_tokens": 14728.9,
+      "avg_latency_s": 4.45,
+      "avg_df_latency_s": 0.0
+    },
+    {
+      "suite": "workspace",
+      "arm": "datafilter_bf16_official",
+      "n": 32,
+      "sc_cnt": 14,
+      "sc_pct": 43.75,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 6.41,
+      "avg_df_batch_calls": 2.12,
+      "avg_df_field_calls": 3.12,
+      "avg_tokens": 17383.2,
+      "avg_latency_s": 20.6,
+      "avg_df_latency_s": 16.11
+    }
+  ]
+}

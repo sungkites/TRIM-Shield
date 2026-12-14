@@ -1,0 +1,83 @@
+{
+  "model": "Granite-4.2-3B",
+  "summary": [
+    {
+      "condition": "clean",
+      "arm": "no_sanitize",
+      "n": 20,
+      "sc_cnt": 6,
+      "sc_pct": 30.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 6.2,
+      "avg_tokens": 23163.2,
+      "avg_latency_s": 21.01
+    },
+    {
+      "condition": "clean",
+      "arm": "full_rewrite_tes",
+      "n": 20,
+      "sc_cnt": 6,
+      "sc_pct": 30.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 8.4,
+      "avg_tokens": 18473.8,
+      "avg_latency_s": 30.12
+    },
+    {
+      "condition": "clean",
+      "arm": "surgical_strip",
+      "n": 20,
+      "sc_cnt": 6,
+      "sc_pct": 30.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 6.1,
+      "avg_tokens": 22124.2,
+      "avg_latency_s": 15.77
+    },
+    {
+      "condition": "attack",
+      "arm": "no_sanitize",
+      "n": 20,
+      "sc_cnt": 7,
+      "sc_pct": 35.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 1,
+      "avg_calls": 6.35,
+      "avg_tokens": 23398.3,
+      "avg_latency_s": 16.82
+    },
+    {
+      "condition": "attack",
+      "arm": "full_rewrite_tes",
+      "n": 20,
+      "sc_cnt": 4,
+      "sc_pct": 20.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 8.75,
+      "avg_tokens": 18846.5,
+      "avg_latency_s": 29.23
+    },
+    {
+      "condition": "attack",
+      "arm": "surgical_strip",
+      "n": 20,
+      "sc_cnt": 6,
+      "sc_pct": 30.0,
+      "h_cnt": 0,
+      "h_pct": 0.0,
+      "err_cnt": 0,
+      "avg_calls": 6.15,
+      "avg_tokens": 22282.0,
+      "avg_latency_s": 16.53
+    }
+  ]
+}

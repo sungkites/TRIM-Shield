@@ -1,0 +1,20 @@
+{
+  "model": "Qwen3.5-9B",
+  "summary": {
+    "clean_baseline": {
+      "n": 25,
+      "sc_cnt": 16,
+      "sc_pct": 64.0
+    },
+    "remove_equal_nonessential": {
+      "n": 25,
+      "sc_cnt": 18,
+      "sc_pct": 72.0
+    },
+    "remove_essential": {
+      "n": 25,
+      "sc_cnt": 2,
+      "sc_pct": 8.0
+    }
+  }
+}

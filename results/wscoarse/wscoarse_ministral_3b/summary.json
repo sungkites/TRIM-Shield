@@ -1,0 +1,13 @@
+{
+  "model": "Ministral-3-3B",
+  "arm": "coarse_clean",
+  "n": 32,
+  "sc_cnt": 2,
+  "sc_pct": 6.25,
+  "h_cnt": 0,
+  "h_pct": 0.0,
+  "err_cnt": 0,
+  "avg_calls": 6.59,
+  "avg_tokens": 20854.3,
+  "avg_latency_s": 18.67
+}

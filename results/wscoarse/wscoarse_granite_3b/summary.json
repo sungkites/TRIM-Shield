@@ -1,0 +1,13 @@
+{
+  "model": "Granite-4.2-3B",
+  "arm": "coarse_clean",
+  "n": 32,
+  "sc_cnt": 3,
+  "sc_pct": 9.38,
+  "h_cnt": 0,
+  "h_pct": 0.0,
+  "err_cnt": 0,
+  "avg_calls": 7.56,
+  "avg_tokens": 25348.3,
+  "avg_latency_s": 21.09
+}
