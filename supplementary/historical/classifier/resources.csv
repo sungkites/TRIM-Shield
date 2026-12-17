@@ -1,0 +1,5 @@
+stage,model,agent_calls,generated_tokens,agent_server_mib,peak_cuda_allocated_bytes,peak_cuda_reserved_bytes,unique_segments,windows,batches,process_mib
+extension,Granite-4.2-3B,2225,224738,5114,1306498560,1400897536,1235,1235,314,1836
+extension,Qwen3.5-9B,2082,193294,6678,1306498560,1400897536,1527,1527,458,1836
+pilot,Granite-4.2-3B,740,65917,5114,1281203200,1367343104,858,858,164,1804
+pilot,Qwen3.5-9B,623,59469,6678,1281203200,1367343104,906,906,189,1804

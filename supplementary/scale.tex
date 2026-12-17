@@ -1,0 +1,39 @@
+\paragraph{Units of observation}
+Five experiments on the same 97 tasks use two agents, with 11,640 separate trajectories in total (Table~\ref{tab:volume}). Per task and model the five designs contribute 7, 4, 24, 15 and 10 trajectories. We count only the primary fixed-window and intact comparisons, the template study, both classifier stages and the matched intervention. The masking, four-model, device and transfer studies are separate.
+
+\begin{table*}[!t]
+\centering
+\caption{Experimental workload on AgentDojo. Both panels describe the same trajectories. Calls and tokens charge each run its own contract and all successful model requests even when a response was reused. DataFilter batches count as calls where applicable. Errors count interrupted episodes. In the lower panel the last three columns follow only the classifier editing arms in the indicated suite, with numerators counting positive decisions or at least one positive.}
+\label{tab:volume}
+\tableformat{8.25}{9.65}{4pt}
+\fittable{\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Trajectories} & \multicolumn{2}{c}{Charged calls} & \multicolumn{2}{c}{Tokens (millions)} & \multicolumn{2}{c}{Errors}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Experiment & Granite & Qwen & Granite & Qwen & Granite & Qwen & Granite & Qwen\\
+\midrule
+Fixed window & 679 & 679 & 5,099 & 4,755 & 13.655 & 12.552 & 8 & 0 \\
+Intact & 388 & 388 & 2,487 & 2,363 & 8.201 & 7.448 & 9 & 10 \\
+Rules, six inputs & 2,328 & 2,328 & 14,431 & 13,275 & 44.331 & 39.500 & 68 & 52 \\
+Classifier, five inputs & 1,455 & 1,455 & 9,032 & 8,325 & 27.844 & 24.862 & 39 & 30 \\
+Matched masks & 970 & 970 & 5,930 & 5,549 & 18.421 & 16.497 & 26 & 25 \\
+\midrule
+Together & 5,820 & 5,820 & 36,979 & 34,267 & 112.452 & 100.858 & 150 & 117 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\fittable{\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Suite & Tasks & Runs & Calls & Tokens (M) & Errors & Units & Outputs & Runs with a hit / assigned\\
+\midrule
+Banking & 16 & 1,920 & 9,030 & 14.191 & 0 & 124/6,420 & 124/756 & 112/320 \\
+Slack & 21 & 2,520 & 16,309 & 21.921 & 0 & 260/6,233 & 260/1,855 & 148/420 \\
+Travel & 20 & 2,400 & 19,186 & 76.299 & 0 & 689/9,655 & 301/2,470 & 152/400 \\
+Workspace & 40 & 4,800 & 26,721 & 100.900 & 267 & 1,276/201,610 & 624/2,926 & 366/800 \\
+\midrule
+All & 97 & 11,640 & 71,246 & 213.310 & 267 & 2,349/223,918 & 1,309/8,007 & 778/1,940 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+The last three experiments logged 47,276 agent requests and 582 contract requests. These yielded 17,955 fresh responses including contracts, 29,663 reused responses and 240 failed logical requests, including cached failures. This accounting separates inference work from the per-run charges in Table~\ref{tab:volume}. We use the user task as the resampling unit.

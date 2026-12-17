@@ -1,0 +1,5 @@
+﻿method,attempts,successes,observed_harm,api_errors,all_calls,successful_runs_calls,all_calls_per_success,all_tokens,successful_runs_tokens,all_tokens_per_success
+span,194,99,0,4,1147,502,11.5858585859,3446867,1420288,34816.8383838
+field,194,70,0,5,1172,348,16.7428571429,3553469,908084,50763.8428571
+sentence,194,97,0,6,1135,494,11.7010309278,3489860,1455271,35977.9381443
+df_triggered,194,97,0,4,1396,607,14.3917525773,5158303,1892999,53178.3814433

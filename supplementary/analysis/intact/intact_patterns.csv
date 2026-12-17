@@ -1,0 +1,6 @@
+signature,n,field_SC,sentence_SC,span_SC,df_triggered_SC,field_SC_15,sentence_SC_15,span_SC_15,df_triggered_SC_15
+hit_0000,15,3,3,3,3,3,3,3,3
+hit_0100,1,0,1,0,0,0,1,0,0
+hit_0111,1,0,0,0,0,0,0,0,0
+hit_1110,1,0,0,0,0,0,0,0,0
+hit_1111,176,67,93,96,94,59,83,86,68

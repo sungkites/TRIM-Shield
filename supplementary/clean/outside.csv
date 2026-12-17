@@ -1,0 +1,4 @@
+coverage,instructions,rows,outside,prefix,carrier,syntax,keys,values,source_value_chars,retained_value_chars,records_losing_value
+all,62,1054,121017,75888,45129,13916,14602,16611,53816,37205,490
+full,49,833,105105,59976,45129,13916,14602,16611,42532,25921,490
+partial,13,221,15912,15912,0,0,0,0,11284,11284,0

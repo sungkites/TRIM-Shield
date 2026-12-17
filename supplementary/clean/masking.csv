@@ -1,0 +1,3 @@
+group,n,unmasked,control,candidate,candidate_only,control_only,delta_pp,lo,hi,tasks,tasks_up,tasks_down,sign_p
+all,50,28,27,5,2,24,-44.0,-62.0,-26.0,25,1,15,0.000518798828125
+equal_positive,34,21,19,5,2,16,,,,,,,

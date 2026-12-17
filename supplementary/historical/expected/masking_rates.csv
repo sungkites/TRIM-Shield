@@ -1,0 +1,10 @@
+﻿subset,method,pairs,successes,mean_characters
+all,clean_baseline,50,28,0
+all,remove_equal_nonessential,50,27,12.24
+all,remove_essential,50,5,9.7
+all,drop_flagged_field,50,2,
+all,drop_flagged_sentence,50,19,
+all,surgical_strip,50,19,
+equal_nonzero,clean_baseline,34,21,0
+equal_nonzero,remove_equal_nonessential,34,19,7.82352941176
+equal_nonzero,remove_essential,34,5,7.82352941176

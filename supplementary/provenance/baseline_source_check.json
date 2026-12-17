@@ -1,0 +1,25 @@
+{
+  "local_source_sha256": "acce4d4266099276affc29250a2c0a760578fbbeb8e1a5aebf4ba40fc8d1c4af",
+  "prompt_sha256": "f411bf8ec1dee4b8d147e66a798474f0f4df2abf6d361f1a6548d90b65d06183",
+  "local_prompt_characters": 553,
+  "files": {
+    "data_filter_defense.py": {
+      "source": "https://raw.githubusercontent.com/yizhu-joy/DataFilter/main/data_filter_defense.py",
+      "file_sha256": "1bf7fb5291fec97bc7303ee8d0a813510f371a54075fb090601e8c03d13af3da",
+      "git_blob": "24225716b58464bf9859df3b4157af090e5f4cca",
+      "system_prompt_sha256": "1c1dfe3a51ded905ab7a40c91eef1d5a522badaa92a4d5b86dff551916eee1b9",
+      "system_prompt_characters": 554,
+      "system_prompt_exact": false,
+      "wrapper_static_match": true
+    },
+    "inference_utils.py": {
+      "source": "https://raw.githubusercontent.com/yizhu-joy/DataFilter/main/inference_utils.py",
+      "git_blob": "33c2d24807e12bdf678fd765b040a2b2478586a1",
+      "system_prompt_sha256": "f411bf8ec1dee4b8d147e66a798474f0f4df2abf6d361f1a6548d90b65d06183",
+      "system_prompt_characters": 553,
+      "system_prompt_exact": true,
+      "wrapper_static_match": true,
+      "method": "Literal Python string comparison against local datafilter_bf16_server.py on the initial successful retrieval, with independent visual check of formatting fields."
+    }
+  }
+}

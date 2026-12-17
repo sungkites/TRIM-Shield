@@ -1,0 +1,10 @@
+benchmark,domain,n,any_trigger,api_errors,edited_with_error,parent_n,parents_edited,clean_success,gate_success,edited_gate_only_success,edited_span_only_success,edited_success
+AgentDojo_fixed,all,194,5,1,0,97,3,105,106,0,0,3
+AgentDojo_fixed,banking,32,0,0,0,16,0,17,17,0,0,0
+AgentDojo_fixed,slack,42,0,0,0,21,0,28,28,0,0,0
+AgentDojo_fixed,travel,40,0,0,0,20,0,18,18,0,0,0
+AgentDojo_fixed,workspace,80,5,1,0,40,3,42,43,0,0,3
+AgentDyn,all,120,28,1,0,60,17,17,19,3,1,7
+AgentDyn,dailylife,40,20,1,0,20,13,6,9,3,0,3
+AgentDyn,github,40,8,0,0,20,4,10,9,0,1,4
+AgentDyn,shopping,40,0,0,0,20,0,1,1,0,0,0

@@ -1,0 +1,10 @@
+policy,n,trace,trace_observations,distinct_observations,n_with_candidates,retained,kept_all,joint,n_with_candidates_unique,cluster_joint_pct
+gate,97,76,37,42,53,75,45,6,28,7.936508
+span,97,0,0,42,53,75,45,45,28,93.650794
+sentence,97,0,0,42,53,72,44,44,28,90.079365
+old,97,36,18,42,53,72,44,22,28,47.222222
+marker,97,36,18,42,53,72,44,22,28,47.222222
+keep_fallback,97,36,18,42,53,72,44,22,28,47.222222
+no_fallback,97,36,18,42,53,72,44,22,28,47.222222
+project_fallback,97,36,18,42,53,72,44,22,28,47.222222
+field,97,0,0,42,53,56,29,29,28,47.222222

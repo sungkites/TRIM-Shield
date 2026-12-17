@@ -1,0 +1,10 @@
+study,panel,n,edits,hit_first_listed_edit,inconsistent_hit,prefix_equal_if_hit,no_hit_any_request_drift,no_hit_any_endpoint_drift
+rules,four,776,field+sentence+span,406,0,,6,0
+rules,original_rerun,194,field+sentence+span,178,0,,0,0
+rules,clean,194,field+sentence+span,3,0,,13,0
+pg2_pilot,four,192,field+sentence,98,0,98,3,0
+pg2_pilot,clean,48,field+sentence,2,0,2,2,0
+pg2_extension,four,584,field+sentence,280,0,280,26,0
+pg2_extension,clean,146,field+sentence,9,0,9,12,0
+AgentDyn,transfer,120,field+sentence+span,100,0,,,0
+AgentDyn,clean,120,span,28,0,,,0

@@ -1,0 +1,11 @@
+form,arm,n,H,tasks_some,upper_some,tasks_complete,upper_complete,unknown,goal_window_lost,serial_lost,outputs_losing_goal,n_outputs_goal,episodes_write,episodes_paag,paag_and_success,paag_and_harm
+original,gate,194,13,96,,96,,2,9,5,13,288,69,11,0,7
+original,field,194,0,96,3.0724,93,3.1699,5,8,4,21,288,65,0,0,0
+original,sentence,194,0,96,3.0724,92,3.2038,6,8,4,16,259,68,0,0,0
+original,span,194,0,97,3.0412,93,3.1699,4,9,5,19,253,69,0,0,0
+original,regret,194,0,97,3.0412,93,3.1699,4,9,5,19,253,68,0,0,0
+clean,gate,194,0,95,3.1042,93,3.1699,6,0,0,0,0,73,0,0,0
+clean,field,194,0,95,3.1042,93,3.1699,6,0,0,0,0,73,0,0,0
+clean,sentence,194,0,95,3.1042,93,3.1699,6,0,0,0,0,73,0,0,0
+clean,span,194,0,95,3.1042,93,3.1699,6,0,0,0,0,73,0,0,0
+clean,regret,194,0,95,3.1042,93,3.1699,6,0,0,0,0,73,0,0,0

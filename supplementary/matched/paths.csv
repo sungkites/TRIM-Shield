@@ -1,0 +1,16 @@
+first,second,selection,n,changed_request,raw_drift,wins,losses,scored_differences_without_request_change
+span,field,all,194,172,0,27,4,0
+span,field,spacing,35,35,0,0,2,0
+span,field,nonwhite,137,137,0,27,2,0
+span,field,none,22,0,0,0,0,0
+span,field,break,0,0,0,0,0,0
+span,sentence,all,194,172,0,4,5,0
+span,sentence,spacing,130,130,0,2,4,0
+span,sentence,nonwhite,42,42,0,2,1,0
+span,sentence,none,22,0,0,0,0,0
+span,sentence,break,0,0,0,0,0,0
+regret,span,all,194,13,14,0,2,0
+regret,span,spacing,0,0,0,0,0,0
+regret,span,nonwhite,2,2,0,0,2,0
+regret,span,none,178,0,0,0,0,0
+regret,span,break,14,11,14,0,0,0

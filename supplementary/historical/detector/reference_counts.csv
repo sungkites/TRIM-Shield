@@ -1,0 +1,4 @@
+rules,pairs,clean_leaf_instances,clean_unique_texts_counted_separately_by_task,clean_edited_leaf_instances,clean_observations_with_any_edit,changed_leaves,changed_leaves_edited,unchanged_leaves_edited,observations_with_any_edit,observations_with_changed_leaf_edited,observations_with_all_changed_leaves_edited
+both,97,2100,1647,2,2,148,121,2,97,97,82
+no_wrapper_patterns,97,2100,1647,2,2,148,121,2,97,97,82
+no_cue_patterns,97,2100,1647,0,0,148,121,0,97,97,82

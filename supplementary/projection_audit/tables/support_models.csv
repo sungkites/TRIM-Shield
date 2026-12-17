@@ -1,0 +1,7 @@
+status,model,n,drop_flagged_field,drop_flagged_sentence,surgical_strip,datafilter_triggered,clean_baseline,remove_equal_nonessential,remove_essential,clusters,weighted_effect_pp,cluster_wins,cluster_losses
+present,both,34,1,19,18,18,20,19,4,14,45.833333,9,0
+present,granite_3b,17,1,7,6,6,8,6,2,14,27.380952,5,0
+present,qwen35_9b,17,0,12,12,12,12,13,2,14,64.285714,9,0
+absent,both,16,1,0,1,1,8,8,1,2,0.0,0,0
+absent,granite_3b,8,1,0,1,1,4,3,1,2,0.0,0,0
+absent,qwen35_9b,8,0,0,0,0,4,5,0,2,0.0,0,0

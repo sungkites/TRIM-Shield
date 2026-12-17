@@ -1,0 +1,13 @@
+policy,location,clean,present,retained,retention_pct
+gate,same,30,20,20,100.0
+gate,sib,55,55,55,100.0
+gate,all,85,75,75,100.0
+span,same,30,20,20,100.0
+span,sib,55,55,55,100.0
+span,all,85,75,75,100.0
+expand,same,30,20,17,85.0
+expand,sib,55,55,55,100.0
+expand,all,85,75,72,96.0
+field,same,30,20,0,0.0
+field,sib,55,55,55,100.0
+field,all,85,75,55,73.33333

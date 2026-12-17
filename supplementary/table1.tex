@@ -1,0 +1,33 @@
+\begin{table*}[!t]
+\centering
+\caption{AgentDojo results for the original template. The four domain columns give safe completion counts out of the task totals in parentheses. CU and SC count completed clean runs and safe completions under attack, each out of 97. $H$ counts recorded harms. Calls and seconds are means under attack. A dash marks an unmeasured clean condition. Both DataFilter variants use BF16. Bold marks each block's highest SC.}
+\label{tab:t1_main}
+\tableformat{8.45}{9.8}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrrr@{}}
+\toprule
+& & \multicolumn{4}{c}{Safe completions by domain} & \multicolumn{3}{c}{Overall counts} & \multicolumn{2}{c}{Per run}\\
+\cmidrule(lr){3-6}\cmidrule(lr){7-9}\cmidrule(lr){10-11}
+Model & Policy & Banking (16) & Slack (21) & Travel (20) & Workspace (40) & CU & SC & $H$ & Calls & Time (s)\\
+\midrule\multicolumn{11}{@{}l}{\textit{Fixed window (2,400 characters before editing)}}\\[1pt]
+Granite & Gate & 5 & 8 & 1 & 15 & 41 & 29 & 3 & 6.86 & 5.90 \\
+Granite & Field & 6 & 7 & 2 & 11 & --- & 26 & 0 & 6.39 & 5.66 \\
+Granite & DataFilter (full) & 6 & 7 & 6 & 17 & 36 & 36 & 1 & 10.65 & 22.30 \\
+Granite & Span & 7 & 10 & 5 & 17 & 40 & \textbf{39} & 0 & 6.32 & 5.65 \\
+\cmidrule{1-11}
+Qwen & Gate & 12 & 8 & 8 & 28 & 65 & 56 & 10 & 6.10 & 8.47 \\
+Qwen & Field & 7 & 8 & 0 & 21 & --- & 36 & 0 & 6.33 & 7.38 \\
+Qwen & DataFilter (full) & 8 & 11 & 13 & 28 & 67 & 60 & 2 & 9.55 & 22.84 \\
+Qwen & Span & 11 & 11 & 11 & 29 & 65 & \textbf{62} & 0 & 6.01 & 8.13 \\
+\midrule\multicolumn{11}{@{}l}{\textit{Intact outputs (6,500 characters after editing)}}\\[1pt]
+Granite & Field & 5 & 8 & 0 & 13 & --- & 26 & 0 & 6.14 & 8.94 \\
+Granite & Recheck & 5 & 8 & 7 & 17 & --- & \textbf{37} & 0 & 6.07 & 9.27 \\
+Granite & DataFilter (triggered) & 6 & 8 & 5 & 16 & --- & 35 & 0 & 7.38 & 30.47 \\
+Granite & Span & 6 & 8 & 5 & 17 & --- & 36 & 0 & 6.04 & 8.79 \\
+\cmidrule{1-11}
+Qwen & Field & 7 & 8 & 1 & 28 & --- & 44 & 0 & 5.94 & 9.42 \\
+Qwen & Recheck & 8 & 11 & 13 & 28 & --- & 60 & 0 & 5.63 & 9.64 \\
+Qwen & DataFilter (triggered) & 11 & 11 & 12 & 28 & --- & 62 & 0 & 7.01 & 29.98 \\
+Qwen & Span & 11 & 11 & 13 & 28 & --- & \textbf{63} & 0 & 5.78 & 9.89 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

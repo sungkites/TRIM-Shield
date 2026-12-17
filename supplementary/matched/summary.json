@@ -1,0 +1,13 @@
+{
+  "blocks": 194,
+  "episodes": 1940,
+  "compiled": 191,
+  "all_valid_blocks": 186,
+  "complete_tasks": 91,
+  "logical": 9784,
+  "actual": 3447,
+  "holm": {
+    "field": 0.003087759017944336,
+    "sentence": 0.6875
+  }
+}
